@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Physics MCQ – Exam in Progress</title>
+  <link rel="stylesheet" href="exam.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚛️</text></svg>" />
+</head>
+<body>
+
+  <!-- ── Countdown Overlay ── -->
+  <div id="countdown-overlay">
+    <span class="countdown-label">Get Ready</span>
+    <div id="countdown-number">3</div>
+    <span class="countdown-sublabel">Exam begins in…</span>
+  </div>
+
+  <!-- ── Exam Header (sticky) ── -->
+  <header id="exam-header" style="display:none;">
+    <div class="exam-logo">
+      <div class="exam-logo-icon">⚛️</div>
+      <span class="exam-logo-text">Physics MCQ</span>
+    </div>
+
+    <div id="timer-display">45:00</div>
+
+    <div class="header-right">
+      <div class="progress-text" id="progress-text">0 / 40 answered</div>
+      <button id="submit-btn">✓ Submit</button>
+    </div>
+  </header>
+
+  <!-- ── Main Body ── -->
+  <main id="exam-body" style="display:none;">
+
+    <!-- Questions Feed -->
+    <div id="questions-feed">
+      <!-- Question cards injected by exam.js -->
+    </div>
+
+    <!-- Navigator Panel -->
+    <aside id="navigator-panel">
+      <div class="nav-panel-header" id="nav-panel-header">
+        <div>
+          <div class="nav-panel-title">Question Navigator</div>
+          <div class="nav-panel-stats">
+            <div class="nav-stat">
+              <div class="nav-dot answered"></div>
+              <span id="nav-answered-count">0</span> answered
+            </div>
+            <div class="nav-stat">
+              <div class="nav-dot unanswered"></div>
+              <span id="nav-unanswered-count">40</span> left
+            </div>
+          </div>
+        </div>
+        <span class="nav-toggle-icon">▲</span>
+      </div>
+      <div class="nav-grid" id="nav-grid">
+        <!-- Nav buttons injected by exam.js -->
+      </div>
+    </aside>
+
+  </main>
+
+  <!-- ── Submit Confirmation Modal ── -->
+  <div class="modal-overlay hidden" id="submit-modal">
+    <div class="modal-card">
+      <div class="modal-icon warning">⚠️</div>
+      <h3 class="modal-title">Submit Exam?</h3>
+      <p class="modal-body">Are you sure you want to submit your answers?</p>
+      <div id="unanswered-warning" class="modal-unanswered" style="display:none;"></div>
+      <div class="modal-actions">
+        <button class="btn btn-secondary" onclick="closeModal()">Continue Solving</button>
+        <button class="btn btn-danger" onclick="confirmSubmit()">Submit Anyway</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="exam.js"></script>
+  <script src="timer.js"></script>
+</body>
+</html>

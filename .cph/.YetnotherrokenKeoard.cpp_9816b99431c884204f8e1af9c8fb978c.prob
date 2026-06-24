@@ -1,0 +1,1 @@
+{"name":"Local: YetnotherrokenKeoard","url":"d:\\C++\\YetnotherrokenKeoard.cpp","tests":[{"id":1770653714630,"input":"2\n5\n1 7 6 7 67\n5\n1 3 5 7 8\n","output":"YES\nNO\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\C++\\YetnotherrokenKeoard.cpp","group":"local","local":true}
