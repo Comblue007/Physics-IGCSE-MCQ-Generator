@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Physics MCQ – Results</title>
+  <link rel="stylesheet" href="result.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚛️</text></svg>" />
+</head>
+<body>
+
+  <!-- ── Header ── -->
+  <header class="result-header">
+    <a class="logo" href="index.html">
+      <div class="logo-icon">⚛️</div>
+      <span class="logo-text">Physics MCQ Generator</span>
+    </a>
+    <span style="color:var(--blue-200,#bfdbfe);font-size:.8rem;">Exam Complete</span>
+  </header>
+
+  <!-- ── Result Page ── -->
+  <div class="result-page">
+
+    <!-- Score Hero Card -->
+    <div class="score-hero" id="score-hero">
+      <div class="student-greeting">Results for</div>
+      <div class="student-name-display" id="student-name-display">—</div>
+
+      <!-- Circular Progress Ring -->
+      <div class="score-ring-wrap">
+        <svg class="score-ring-svg" viewBox="0 0 160 160">
+          <circle class="score-ring-track" cx="80" cy="80" r="70" />
+          <circle class="score-ring-fill" id="score-ring" cx="80" cy="80" r="70"
+            stroke-dasharray="439.82"
+            stroke-dashoffset="439.82"
+          />
+        </svg>
+        <div class="score-center-text">
+          <div class="score-fraction" id="score-fraction">—/40</div>
+          <div class="score-label">Score</div>
+        </div>
+      </div>
+
+      <div class="score-pct" id="score-pct">—%</div>
+      <div class="score-grade" id="score-grade">—</div>
+
+      <!-- Detailed Stats -->
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-value correct" id="stat-correct">—</div>
+          <div class="stat-label">Correct</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value wrong" id="stat-wrong">—</div>
+          <div class="stat-label">Incorrect</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value time" id="stat-time">—</div>
+          <div class="stat-label">Time Used</div>
+        </div>
+      </div>
+
+      <!-- Actions -->
+      <div class="result-actions">
+        <button class="btn btn-secondary" onclick="location.href='index.html'">
+          🏠 New Exam
+        </button>
+        <button class="btn btn-primary" id="review-btn" onclick="scrollToReview()">
+          📋 Review Answers
+        </button>
+      </div>
+    </div>
+
+    <!-- ── Review Section ── -->
+    <div class="review-section" id="review-section">
+      <h2 class="review-heading">📋 Answer Review</h2>
+      <div class="review-questions" id="review-questions">
+        <!-- Injected by review.js -->
+      </div>
+    </div>
+
+  </div>
+
+  <script src="review.js"></script>
+</body>
+</html>
